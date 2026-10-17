@@ -1,0 +1,32 @@
+# Finder Bundle
+
+A bundle with an **amethyst shard** in it, in a module slot. It makes chosen ores flash in the
+picture.
+
+![Three modules: a coal pouch, a depth gauge and a finder bundle holding an iron nugget and an amethyst shard](images/finder-bundle-gui.png)
+
+## Samples
+Put a sample of each ore you want into the bundle. A sample is anything made of the ore:
+raw ore, ingot, a single nugget, gem, dust or block. Supported: coal, iron, copper, gold,
+redstone, lapis, diamond, emerald, quartz, and netherite scrap for ancient debris; deepslate and
+nether variants are included.
+
+**Modded ores** work too when the mod uses the common `c:` tags: an item in `c:ingots/tin` finds the
+blocks in `c:ores/tin`.
+
+A **chest** as sample (chest, trapped chest, or modded chests) makes every block with an inventory
+flash: chests, barrels, shulker boxes, hoppers, furnaces and modded containers.
+
+## The flash
+Each found block flashes in four steps: white, its own color, black, its own color. With
+several samples you can still tell which ore is which.
+
+![Iron ore caught in the white step of the flash (the two white squares on the left)](images/finder-flash.png)
+
+## Notes
+- Nothing in a finder bundle is ever burned, coal included.
+- It works from the [Copper CRT](Copper-CRT) on; the Stone CRT has no module slots.
+
+
+---
+[Home](Home) · [Getting Started](Getting-Started) · [Best Practice](Best-Practice)
