@@ -27,7 +27,7 @@ several samples you can still tell which ore is which.
 ## Notes
 - Nothing in a finder bundle is ever burned, coal included.
 - It works from the [Copper CRT](Copper-CRT) on; the Stone CRT has no module slots.
-- You can pimp a copper CRT with a finder bundle. Normally, all ores are white. No way to tell them apart. Guess what happens if you give it a finder bundle with an iron nugget?
+
 
 ---
 [Home](Home) · [Getting Started](Getting-Started) · [Best Practice](Best-Practice)
